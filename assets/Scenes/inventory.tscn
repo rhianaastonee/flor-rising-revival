@@ -1,0 +1,154 @@
+[gd_scene format=3 uid="uid://kxa2uf078sxv"]
+
+[ext_resource type="Texture2D" uid="uid://ckcbr3awf5hd3" path="res://assets/2D_tilemap_assets/Cute_Fantasy_Free/Tiles/slotTile.png" id="1_8hnha"]
+[ext_resource type="Script" uid="uid://dskplo1x2lmbt" path="res://assets/Scripts/inventory_ui.gd" id="1_kvsok"]
+[ext_resource type="PackedScene" uid="uid://iljy6o1hrero" path="res://assets/Scenes/slot.tscn" id="2_kvsok"]
+
+[sub_resource type="FontFile" id="FontFile_15ue6"]
+subpixel_positioning = 0
+msdf_pixel_range = 14
+msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/15/0/ascent = 0.0
+cache/0/15/0/descent = 0.0
+cache/0/15/0/underline_position = 0.0
+cache/0/15/0/underline_thickness = 0.0
+cache/0/15/0/scale = 1.0
+cache/0/14/0/ascent = 0.0
+cache/0/14/0/descent = 0.0
+cache/0/14/0/underline_position = 0.0
+cache/0/14/0/underline_thickness = 0.0
+cache/0/14/0/scale = 1.0
+cache/0/13/0/ascent = 0.0
+cache/0/13/0/descent = 0.0
+cache/0/13/0/underline_position = 0.0
+cache/0/13/0/underline_thickness = 0.0
+cache/0/13/0/scale = 1.0
+cache/0/12/0/ascent = 0.0
+cache/0/12/0/descent = 0.0
+cache/0/12/0/underline_position = 0.0
+cache/0/12/0/underline_thickness = 0.0
+cache/0/12/0/scale = 1.0
+cache/0/11/0/ascent = 0.0
+cache/0/11/0/descent = 0.0
+cache/0/11/0/underline_position = 0.0
+cache/0/11/0/underline_thickness = 0.0
+cache/0/11/0/scale = 1.0
+cache/0/10/0/ascent = 0.0
+cache/0/10/0/descent = 0.0
+cache/0/10/0/underline_position = 0.0
+cache/0/10/0/underline_thickness = 0.0
+cache/0/10/0/scale = 1.0
+cache/0/9/0/ascent = 0.0
+cache/0/9/0/descent = 0.0
+cache/0/9/0/underline_position = 0.0
+cache/0/9/0/underline_thickness = 0.0
+cache/0/9/0/scale = 1.0
+cache/0/8/0/ascent = 0.0
+cache/0/8/0/descent = 0.0
+cache/0/8/0/underline_position = 0.0
+cache/0/8/0/underline_thickness = 0.0
+cache/0/8/0/scale = 1.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_pmfg4"]
+font = SubResource("FontFile_15ue6")
+font_size = 8
+font_color = Color(0.47269976, 0.19075102, 0.2410151, 1)
+outline_size = 3
+outline_color = Color(0.89492244, 0.89492244, 0.8949224, 1)
+shadow_size = 4
+
+[node name="InventoryUI" type="Control" unique_id=1940396902]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_kvsok")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=311489619]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(1.0020244, 1.0073994)
+texture = ExtResource("1_8hnha")
+region_rect = Rect2(6, 11, 15, 14)
+
+[node name="Label" type="Label" parent="NinePatchRect" unique_id=1778614348]
+layout_mode = 0
+offset_left = 8.981817
+offset_top = 2.9779644
+offset_right = 50.98182
+offset_bottom = 25.977964
+scale = Vector2(0.53392214, 0.45154625)
+text = "INVENTORY"
+label_settings = SubResource("LabelSettings_pmfg4")
+
+[node name="GridContainer" type="GridContainer" parent="NinePatchRect" unique_id=641949762]
+layout_mode = 0
+offset_left = 1.9959593
+offset_top = 10.919204
+offset_right = 151.99596
+offset_bottom = 90.919205
+scale = Vector2(0.17644554, 0.19473211)
+pivot_offset = Vector2(2.055, 0)
+theme_override_constants/h_separation = 25
+theme_override_constants/v_separation = 25
+columns = 5
+
+[node name="Slot" parent="NinePatchRect/GridContainer" unique_id=2046247687 instance=ExtResource("2_kvsok")]
+layout_mode = 2
+
+[node name="Slot2" parent="NinePatchRect/GridContainer" unique_id=361874306 instance=ExtResource("2_kvsok")]
+layout_mode = 2
+
+[node name="Slot3" parent="NinePatchRect/GridContainer" unique_id=2026990388 instance=ExtResource("2_kvsok")]
+layout_mode = 2
+
+[node name="Slot4" parent="NinePatchRect/GridContainer" unique_id=797118114 instance=ExtResource("2_kvsok")]
+layout_mode = 2
+
+[node name="Slot5" parent="NinePatchRect/GridContainer" unique_id=1758985907 instance=ExtResource("2_kvsok")]
+layout_mode = 2
+
+[node name="Slot6" parent="NinePatchRect/GridContainer" unique_id=1675975289 instance=ExtResource("2_kvsok")]
+layout_mode = 2
+
+[node name="Slot7" parent="NinePatchRect/GridContainer" unique_id=2120773664 instance=ExtResource("2_kvsok")]
+layout_mode = 2
+
+[node name="Slot8" parent="NinePatchRect/GridContainer" unique_id=492841949 instance=ExtResource("2_kvsok")]
+layout_mode = 2
+
+[node name="Slot9" parent="NinePatchRect/GridContainer" unique_id=1305786778 instance=ExtResource("2_kvsok")]
+layout_mode = 2
+
+[node name="Slot10" parent="NinePatchRect/GridContainer" unique_id=498083688 instance=ExtResource("2_kvsok")]
+layout_mode = 2
+
+[node name="Slot11" parent="NinePatchRect/GridContainer" unique_id=1060546244 instance=ExtResource("2_kvsok")]
+layout_mode = 2
+
+[node name="Slot12" parent="NinePatchRect/GridContainer" unique_id=940248984 instance=ExtResource("2_kvsok")]
+layout_mode = 2
+
+[node name="Slot13" parent="NinePatchRect/GridContainer" unique_id=1999510046 instance=ExtResource("2_kvsok")]
+layout_mode = 2
+
+[node name="Slot14" parent="NinePatchRect/GridContainer" unique_id=897327333 instance=ExtResource("2_kvsok")]
+layout_mode = 2
+
+[node name="Slot15" parent="NinePatchRect/GridContainer" unique_id=1287973555 instance=ExtResource("2_kvsok")]
+layout_mode = 2

@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://h8pvm8ks4wcm"]
 
-[ext_resource type="Script" uid="uid://nkjjvjyeb0ih" path="res://assets/Scripts/farmer2.gd" id="1_6ku4o"]
+[ext_resource type="Script" uid="uid://c8t0p84ioj602" path="res://assets/Scripts/farmer.gd" id="1_6ku4o"]
 [ext_resource type="Texture2D" uid="uid://dbovo7twoxg2k" path="res://assets/2D_tilemap_assets/Cute_Fantasy_Free/Player/Player.png" id="1_mvbi1"]
+[ext_resource type="Texture2D" uid="uid://du0kvld80v65q" path="res://assets/2D_tilemap_assets/Cute_Fantasy_Free/Player/Player_Actions.png" id="3_duniy"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_6ku4o"]
 atlas = ExtResource("1_mvbi1")
@@ -219,6 +220,26 @@ region = Rect2(64, 256, 32, 32)
 atlas = ExtResource("1_mvbi1")
 region = Rect2(96, 256, 32, 32)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_t7o56"]
+atlas = ExtResource("3_duniy")
+region = Rect2(0, 528, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sjj5u"]
+atlas = ExtResource("3_duniy")
+region = Rect2(48, 528, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y37v6"]
+atlas = ExtResource("3_duniy")
+region = Rect2(48, 528, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y2twi"]
+atlas = ExtResource("3_duniy")
+region = Rect2(48, 528, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ns2ai"]
+atlas = ExtResource("3_duniy")
+region = Rect2(48, 528, 48, 48)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_pmfg4"]
 animations = [{
 "frames": [{
@@ -432,19 +453,78 @@ animations = [{
 "loop": 0,
 "name": &"slash_3",
 "speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t7o56")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t7o56")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t7o56")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t7o56")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sjj5u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y37v6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y2twi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ns2ai")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y2twi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y2twi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y2twi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y2twi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t7o56")
+}],
+"loop": 0,
+"name": &"watering",
+"speed": 5.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pmfg4"]
 size = Vector2(18, 20)
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=393561052]
+[sub_resource type="CircleShape2D" id="CircleShape2D_pmfg4"]
+radius = 13.0
+
+[node name="Player" type="CharacterBody2D" unique_id=393561052]
+collision_mask = 2
+motion_mode = 1
 script = ExtResource("1_6ku4o")
+speed = null
+sprint_multiplier = null
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1407534947]
 sprite_frames = SubResource("SpriteFrames_pmfg4")
-animation = &"double_slash"
+animation = &"idle_forward"
 autoplay = "idle_forward"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1950644135]
 position = Vector2(2, -1)
 shape = SubResource("RectangleShape2D_pmfg4")
+
+[node name="PickupArea" type="Area2D" parent="." unique_id=1318379317]
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PickupArea" unique_id=146934319]
+position = Vector2(0, 4)
+scale = Vector2(1.014974, 0.51429313)
+shape = SubResource("CircleShape2D_pmfg4")

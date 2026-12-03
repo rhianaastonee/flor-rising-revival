@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dvnurr0vcj4b8"
-path="res://.godot/imported/Floors_Tiles.png-b9eb6ce4bed9d0cfd49a77295eec4a92.ctex"
+path="res://.godot/imported/Floors_Tiles.png-71a9fb48f8f924b0e243da3a955ab8eb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/2D_tilemap_assets/Floors_Tiles.png"
-dest_files=["res://.godot/imported/Floors_Tiles.png-b9eb6ce4bed9d0cfd49a77295eec4a92.ctex"]
+source_file="res://assets/2D_tilemap_assets/Cute_Fantasy_Free/Tiles/Floors_Tiles.png"
+dest_files=["res://.godot/imported/Floors_Tiles.png-71a9fb48f8f924b0e243da3a955ab8eb.ctex"]
 
 [params]
 

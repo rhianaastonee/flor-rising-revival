@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://c1yyt8ddc0sqe"]
+
+[ext_resource type="Texture2D" uid="uid://dv4ctn2gffq6y" path="res://assets/2D_tilemap_assets/Cute_Fantasy_Free/Outdoor decoration/Outdoor_Decor_Free.png" id="1_5mr2k"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x6qdw"]
+atlas = ExtResource("1_5mr2k")
+region = Rect2(96, 32, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pmfg4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x6qdw")
+}],
+"loop": 0,
+"name": &"dead_crop_1",
+"speed": 5.0
+}]
+
+[node name="dead_crop_1" type="Area2D" unique_id=1685030253]
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=2094667479]
+position = Vector2(-5, -5)
+scale = Vector2(1.0892857, 1.0520834)
+sprite_frames = SubResource("SpriteFrames_pmfg4")
+animation = &"dead_crop_1"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=663439942]

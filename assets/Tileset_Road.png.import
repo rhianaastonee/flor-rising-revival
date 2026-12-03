@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c3s2xxrmkh8pd"
-path="res://.godot/imported/Dungeon_Tiles.png-0159828841ecb9c4844426312d640c30.ctex"
+uid="uid://djerddh4ajj5k"
+path="res://.godot/imported/Tileset_Road.png-fdc3c1deaaf83293dbb9d399c6a07bf9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/2D_tilemap_assets/Dungeon_Tiles.png"
-dest_files=["res://.godot/imported/Dungeon_Tiles.png-0159828841ecb9c4844426312d640c30.ctex"]
+source_file="res://assets/Tileset_Road.png"
+dest_files=["res://.godot/imported/Tileset_Road.png-fdc3c1deaaf83293dbb9d399c6a07bf9.ctex"]
 
 [params]
 

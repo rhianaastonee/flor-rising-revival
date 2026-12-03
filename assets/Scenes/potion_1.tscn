@@ -1,0 +1,126 @@
+[gd_scene format=3 uid="uid://bhmowhpq2r0fn"]
+
+[ext_resource type="Texture2D" uid="uid://c4nl2hu8dj42g" path="res://assets/red_potion_spritesheet.png" id="1_bxfhx"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_pmfg4"]
+radius = 4.0
+height = 12.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mbroe"]
+atlas = ExtResource("1_bxfhx")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uvn3n"]
+atlas = ExtResource("1_bxfhx")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_swkk5"]
+atlas = ExtResource("1_bxfhx")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5fpfy"]
+atlas = ExtResource("1_bxfhx")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5wrf5"]
+atlas = ExtResource("1_bxfhx")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8kf5q"]
+atlas = ExtResource("1_bxfhx")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_afukb"]
+atlas = ExtResource("1_bxfhx")
+region = Rect2(64, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kihta"]
+atlas = ExtResource("1_bxfhx")
+region = Rect2(96, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x3n47"]
+atlas = ExtResource("1_bxfhx")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qcisc"]
+atlas = ExtResource("1_bxfhx")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gk7kh"]
+atlas = ExtResource("1_bxfhx")
+region = Rect2(64, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0ktsf"]
+atlas = ExtResource("1_bxfhx")
+region = Rect2(96, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ot5os"]
+atlas = ExtResource("1_bxfhx")
+region = Rect2(0, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c665s"]
+atlas = ExtResource("1_bxfhx")
+region = Rect2(32, 96, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pmfg4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mbroe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uvn3n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_swkk5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5fpfy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5wrf5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8kf5q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_afukb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kihta")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x3n47")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qcisc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gk7kh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0ktsf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ot5os")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c665s")
+}],
+"loop": 1,
+"name": &"red_potion_idle",
+"speed": 5.0
+}]
+
+[node name="Area2D" type="Area2D" unique_id=1131896991]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1154688904]
+position = Vector2(-1, -1)
+shape = SubResource("CapsuleShape2D_pmfg4")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1145098223]
+position = Vector2(2, -1)
+sprite_frames = SubResource("SpriteFrames_pmfg4")
+animation = &"red_potion_idle"
+frame = 1
+frame_progress = 0.3451464

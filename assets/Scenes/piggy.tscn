@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://drq1jpsht6idq"]
+
+[ext_resource type="Texture2D" uid="uid://b7tecaw0f0bov" path="res://assets/2D_tilemap_assets/Cute_Fantasy_Free/Animals/Pig/Pig.png" id="1_oe28w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j1ehq"]
+size = Vector2(20, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p3plm"]
+atlas = ExtResource("1_oe28w")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jvrrm"]
+atlas = ExtResource("1_oe28w")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i5x62"]
+atlas = ExtResource("1_oe28w")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5f18i"]
+atlas = ExtResource("1_oe28w")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4csp6"]
+atlas = ExtResource("1_oe28w")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pmfg4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p3plm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jvrrm")
+}],
+"loop": 1,
+"name": &"pig_idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i5x62")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5f18i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4csp6")
+}],
+"loop": 1,
+"name": &"pig_walk",
+"speed": 5.0
+}]
+
+[node name="piggy" type="CharacterBody2D" unique_id=1284346821]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1717998057]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_j1ehq")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=727463816]
+sprite_frames = SubResource("SpriteFrames_pmfg4")
+animation = &"pig_walk"
+autoplay = "pig_idle"
+frame_progress = 0.3018003

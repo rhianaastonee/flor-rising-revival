@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://bj4s6q8n0l8d4"]
+
+[ext_resource type="Script" uid="uid://cjdkpqs310ll" path="res://assets/Scripts/world_item.gd" id="1_fwhh0"]
+[ext_resource type="Texture2D" uid="uid://c4bgjith64s76" path="res://assets/2D_tilemap_assets/green_potion_sprites.png" id="1_xpwjb"]
+[ext_resource type="Resource" uid="uid://108si2ko3n14" path="res://assets/items/red_potion.tres" id="2_ot4my"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fwhh0"]
+atlas = ExtResource("1_xpwjb")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ot4my"]
+atlas = ExtResource("1_xpwjb")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8s1dr"]
+atlas = ExtResource("1_xpwjb")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7uolc"]
+atlas = ExtResource("1_xpwjb")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yrt0w"]
+atlas = ExtResource("1_xpwjb")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y456y"]
+atlas = ExtResource("1_xpwjb")
+region = Rect2(64, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_veja4"]
+atlas = ExtResource("1_xpwjb")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_unf4s"]
+atlas = ExtResource("1_xpwjb")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pmfg4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fwhh0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ot4my")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8s1dr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7uolc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yrt0w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y456y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_veja4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_unf4s")
+}],
+"loop": 1,
+"name": &"green_potion_idle",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_pmfg4"]
+height = 27.010738
+
+[node name="green_potion" type="Area2D" unique_id=283924141]
+script = ExtResource("1_fwhh0")
+item_data = ExtResource("2_ot4my")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1656383024]
+position = Vector2(11, 10)
+scale = Vector2(1.5605382, 1.5523573)
+sprite_frames = SubResource("SpriteFrames_pmfg4")
+animation = &"green_potion_idle"
+autoplay = "green_potion_idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=512510906]
+visible = false
+position = Vector2(7, 10)
+scale = Vector2(0.5558671, 0.59235704)
+shape = SubResource("CapsuleShape2D_pmfg4")
