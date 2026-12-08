@@ -3,152 +3,146 @@
 [ext_resource type="Texture2D" uid="uid://ckcbr3awf5hd3" path="res://assets/2D_tilemap_assets/Cute_Fantasy_Free/Tiles/slotTile.png" id="1_8hnha"]
 [ext_resource type="Script" uid="uid://dskplo1x2lmbt" path="res://assets/Scripts/inventory_ui.gd" id="1_kvsok"]
 [ext_resource type="PackedScene" uid="uid://iljy6o1hrero" path="res://assets/Scenes/slot.tscn" id="2_kvsok"]
-
-[sub_resource type="FontFile" id="FontFile_15ue6"]
-subpixel_positioning = 0
-msdf_pixel_range = 14
-msdf_size = 128
-cache/0/variation_coordinates = {}
-cache/0/face_index = 0
-cache/0/embolden = 0.0
-cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
-cache/0/spacing_top = 0
-cache/0/spacing_bottom = 0
-cache/0/spacing_space = 0
-cache/0/spacing_glyph = 0
-cache/0/baseline_offset = 0.0
-cache/0/16/0/ascent = 0.0
-cache/0/16/0/descent = 0.0
-cache/0/16/0/underline_position = 0.0
-cache/0/16/0/underline_thickness = 0.0
-cache/0/16/0/scale = 1.0
-cache/0/15/0/ascent = 0.0
-cache/0/15/0/descent = 0.0
-cache/0/15/0/underline_position = 0.0
-cache/0/15/0/underline_thickness = 0.0
-cache/0/15/0/scale = 1.0
-cache/0/14/0/ascent = 0.0
-cache/0/14/0/descent = 0.0
-cache/0/14/0/underline_position = 0.0
-cache/0/14/0/underline_thickness = 0.0
-cache/0/14/0/scale = 1.0
-cache/0/13/0/ascent = 0.0
-cache/0/13/0/descent = 0.0
-cache/0/13/0/underline_position = 0.0
-cache/0/13/0/underline_thickness = 0.0
-cache/0/13/0/scale = 1.0
-cache/0/12/0/ascent = 0.0
-cache/0/12/0/descent = 0.0
-cache/0/12/0/underline_position = 0.0
-cache/0/12/0/underline_thickness = 0.0
-cache/0/12/0/scale = 1.0
-cache/0/11/0/ascent = 0.0
-cache/0/11/0/descent = 0.0
-cache/0/11/0/underline_position = 0.0
-cache/0/11/0/underline_thickness = 0.0
-cache/0/11/0/scale = 1.0
-cache/0/10/0/ascent = 0.0
-cache/0/10/0/descent = 0.0
-cache/0/10/0/underline_position = 0.0
-cache/0/10/0/underline_thickness = 0.0
-cache/0/10/0/scale = 1.0
-cache/0/9/0/ascent = 0.0
-cache/0/9/0/descent = 0.0
-cache/0/9/0/underline_position = 0.0
-cache/0/9/0/underline_thickness = 0.0
-cache/0/9/0/scale = 1.0
-cache/0/8/0/ascent = 0.0
-cache/0/8/0/descent = 0.0
-cache/0/8/0/underline_position = 0.0
-cache/0/8/0/underline_thickness = 0.0
-cache/0/8/0/scale = 1.0
+[ext_resource type="FontFile" uid="uid://bx47dxq5nqv2l" path="res://assets/fonts/PixelOperator8.ttf" id="4_fxsiq"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_pmfg4"]
-font = SubResource("FontFile_15ue6")
 font_size = 8
 font_color = Color(0.47269976, 0.19075102, 0.2410151, 1)
 outline_size = 3
 outline_color = Color(0.89492244, 0.89492244, 0.8949224, 1)
 shadow_size = 4
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pmfg4"]
+
 [node name="InventoryUI" type="Control" unique_id=1940396902]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
+scale = Vector2(2.2810786, 2.0263178)
 script = ExtResource("1_kvsok")
 
 [node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=311489619]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
-scale = Vector2(1.0020244, 1.0073994)
+scale = Vector2(1.5000095, 1.4515418)
 texture = ExtResource("1_8hnha")
 region_rect = Rect2(6, 11, 15, 14)
 
 [node name="Label" type="Label" parent="NinePatchRect" unique_id=1778614348]
 layout_mode = 0
-offset_left = 8.981817
-offset_top = 2.9779644
-offset_right = 50.98182
-offset_bottom = 25.977964
+offset_left = 4.9683776
+offset_top = 4.419837
+offset_right = 65.968376
+offset_bottom = 27.419838
 scale = Vector2(0.53392214, 0.45154625)
+theme_override_fonts/font = ExtResource("4_fxsiq")
+theme_override_font_sizes/font_size = 16
 text = "INVENTORY"
 label_settings = SubResource("LabelSettings_pmfg4")
 
 [node name="GridContainer" type="GridContainer" parent="NinePatchRect" unique_id=641949762]
 layout_mode = 0
-offset_left = 1.9959593
-offset_top = 10.919204
-offset_right = 151.99596
-offset_bottom = 90.919205
-scale = Vector2(0.17644554, 0.19473211)
+offset_left = 2.8121085
+offset_top = 8.839674
+offset_right = 130.8121
+offset_bottom = 92.839676
+scale = Vector2(0.24351908, 0.30069724)
 pivot_offset = Vector2(2.055, 0)
-theme_override_constants/h_separation = 25
-theme_override_constants/v_separation = 25
-columns = 5
+columns = 3
 
 [node name="Slot" parent="NinePatchRect/GridContainer" unique_id=2046247687 instance=ExtResource("2_kvsok")]
 layout_mode = 2
 
-[node name="Slot2" parent="NinePatchRect/GridContainer" unique_id=361874306 instance=ExtResource("2_kvsok")]
+[node name="Herbal_label" type="Label" parent="NinePatchRect/GridContainer/Slot" unique_id=1466804186]
+texture_filter = 1
+layout_mode = 0
+offset_left = 2.3873205
+offset_top = 21.676971
+offset_right = 92.38732
+offset_bottom = 56.67697
+theme_override_colors/font_color = Color(0.36708844, 0.8496226, 0.24078935, 1)
+theme_override_fonts/font = ExtResource("4_fxsiq")
+theme_override_font_sizes/font_size = 8
+text = "Herb
+drops"
+
+[node name="Slot2" parent="NinePatchRect/GridContainer" unique_id=221940990 instance=ExtResource("2_kvsok")]
 layout_mode = 2
 
-[node name="Slot3" parent="NinePatchRect/GridContainer" unique_id=2026990388 instance=ExtResource("2_kvsok")]
+[node name="Laval_label" type="Label" parent="NinePatchRect/GridContainer/Slot2" unique_id=1973746858]
+layout_mode = 0
+offset_left = 6.2593536
+offset_top = 21.676971
+offset_right = 51.259354
+offset_bottom = 40.67697
+theme_override_colors/font_color = Color(1, 0.3647059, 0.30588236, 1)
+theme_override_fonts/font = ExtResource("4_fxsiq")
+theme_override_font_sizes/font_size = 8
+theme_override_styles/focus = SubResource("StyleBoxFlat_pmfg4")
+text = "Lava
+Dust"
+
+[node name="Slot3" parent="NinePatchRect/GridContainer" unique_id=1025863667 instance=ExtResource("2_kvsok")]
 layout_mode = 2
 
-[node name="Slot4" parent="NinePatchRect/GridContainer" unique_id=797118114 instance=ExtResource("2_kvsok")]
+[node name="Pur_Fruit_label" type="Label" parent="NinePatchRect/GridContainer/Slot3" unique_id=1349118547]
+layout_mode = 0
+offset_left = 0.55698586
+offset_top = 21.676971
+offset_right = 40.556984
+offset_bottom = 40.67697
+theme_override_colors/font_color = Color(0.7294118, 0.4745098, 1, 1)
+theme_override_fonts/font = ExtResource("4_fxsiq")
+theme_override_font_sizes/font_size = 8
+theme_override_styles/focus = SubResource("StyleBoxFlat_pmfg4")
+text = "Purple
+Fruit"
+
+[node name="Slot4" parent="NinePatchRect/GridContainer" unique_id=1750006075 instance=ExtResource("2_kvsok")]
 layout_mode = 2
 
-[node name="Slot5" parent="NinePatchRect/GridContainer" unique_id=1758985907 instance=ExtResource("2_kvsok")]
+[node name="Red_Fruit_label" type="Label" parent="NinePatchRect/GridContainer/Slot4" unique_id=1139155586]
+layout_mode = 0
+offset_left = 4.514965
+offset_top = 20.045597
+offset_right = 36.514965
+offset_bottom = 39.045597
+theme_override_colors/font_color = Color(1, 0.68235296, 0, 1)
+theme_override_fonts/font = ExtResource("4_fxsiq")
+theme_override_font_sizes/font_size = 8
+theme_override_styles/focus = SubResource("StyleBoxFlat_pmfg4")
+text = "Red
+Fruit"
+
+[node name="Slot5" parent="NinePatchRect/GridContainer" unique_id=1378483739 instance=ExtResource("2_kvsok")]
 layout_mode = 2
 
-[node name="Slot6" parent="NinePatchRect/GridContainer" unique_id=1675975289 instance=ExtResource("2_kvsok")]
+[node name="MulchLeaves_label" type="Label" parent="NinePatchRect/GridContainer/Slot5" unique_id=2063471891]
+layout_mode = 0
+offset_left = 3.0678868
+offset_top = 21.030914
+offset_right = 38.067886
+offset_bottom = 40.030914
+theme_override_colors/font_color = Color(1, 0.53333336, 0.050980393, 1)
+theme_override_fonts/font = ExtResource("4_fxsiq")
+theme_override_font_sizes/font_size = 8
+theme_override_styles/focus = SubResource("StyleBoxFlat_pmfg4")
+text = "Mulch
+Leaf"
+
+[node name="Slot6" parent="NinePatchRect/GridContainer" unique_id=1426442583 instance=ExtResource("2_kvsok")]
 layout_mode = 2
 
-[node name="Slot7" parent="NinePatchRect/GridContainer" unique_id=2120773664 instance=ExtResource("2_kvsok")]
-layout_mode = 2
-
-[node name="Slot8" parent="NinePatchRect/GridContainer" unique_id=492841949 instance=ExtResource("2_kvsok")]
-layout_mode = 2
-
-[node name="Slot9" parent="NinePatchRect/GridContainer" unique_id=1305786778 instance=ExtResource("2_kvsok")]
-layout_mode = 2
-
-[node name="Slot10" parent="NinePatchRect/GridContainer" unique_id=498083688 instance=ExtResource("2_kvsok")]
-layout_mode = 2
-
-[node name="Slot11" parent="NinePatchRect/GridContainer" unique_id=1060546244 instance=ExtResource("2_kvsok")]
-layout_mode = 2
-
-[node name="Slot12" parent="NinePatchRect/GridContainer" unique_id=940248984 instance=ExtResource("2_kvsok")]
-layout_mode = 2
-
-[node name="Slot13" parent="NinePatchRect/GridContainer" unique_id=1999510046 instance=ExtResource("2_kvsok")]
-layout_mode = 2
-
-[node name="Slot14" parent="NinePatchRect/GridContainer" unique_id=897327333 instance=ExtResource("2_kvsok")]
-layout_mode = 2
-
-[node name="Slot15" parent="NinePatchRect/GridContainer" unique_id=1287973555 instance=ExtResource("2_kvsok")]
-layout_mode = 2
+[node name="Coins_label" type="Label" parent="NinePatchRect/GridContainer/Slot6" unique_id=119723833]
+layout_mode = 0
+offset_left = 3.7484498
+offset_top = 29.898767
+offset_right = 36.74845
+offset_bottom = 38.898766
+theme_override_colors/font_color = Color(0.4509804, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4_fxsiq")
+theme_override_font_sizes/font_size = 8
+theme_override_styles/focus = SubResource("StyleBoxFlat_pmfg4")
+text = "Coins"

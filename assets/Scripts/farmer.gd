@@ -30,16 +30,20 @@ func _try_pickup() -> void:
 				nearest = area
 	if nearest:
 		nearest.collect()
+		
+	## Approaching the items for inventory pickups, seeing a popup label
 func _ready() -> void:
 	animated_sprite_2d.animation_finished.connect(_on_animation_finished)
 	
 	pickup_area.area_entered.connect(_on_pickup_area_entered)
 	pickup_area.area_exited.connect(_on_pickup_area_exited)
 
+## Promt is the F label that hovers over the items
 func _on_pickup_area_entered(area: Area2D) -> void:
 	if area is WorldItem:
 		area.set_prompt(true)
 
+#after pickup, the label also disappears
 func _on_pickup_area_exited(area: Area2D) -> void:
 	if area is WorldItem:
 		area.set_prompt(false)
@@ -60,7 +64,7 @@ func _physics_process(_delta: float) -> void:
 	#if Input.is_action_just_pressed("pickup"):
 		#try_pickup()
 
-	# Basic movements around the game, NO GRAVITY
+	# Basic movements around the game, NO GRAVITY, use vector
 	var direction := Input.get_vector("move_left", "move_right", "move_up", "move_down")
 	var current_speed := speed
 	if Input.is_action_pressed("sprint"):
