@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://41rcg5k0x66b"]
+
+[ext_resource type="Script" uid="uid://dfea4poh3fn7j" path="res://assets/Scripts/item_data.gd" id="1_fs0wc"]
+
+[resource]
+script = ExtResource("1_fs0wc")
+id = &"Green Potion"
+metadata/_custom_type_script = "uid://dfea4poh3fn7j"

@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://5r2w2b22lwpc"]
+
+[ext_resource type="Script" uid="uid://cjdkpqs310ll" path="res://assets/Scripts/world_item.gd" id="1_bcv0i"]
+[ext_resource type="Texture2D" uid="uid://c4nbm26yngcau" path="res://assets/2D_tilemap_assets/Cute_Fantasy_Free/Tiles/fruit.png" id="1_la7re"]
+[ext_resource type="Resource" uid="uid://bd1v2gbp8sj05" path="res://assets/items/pink_fruit.tres" id="2_frktu"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_dg806"]
+radius = 6.0
+height = 16.0
+
+[node name="Pinki Fruit" type="Area2D" unique_id=1111269337]
+collision_layer = 4
+script = ExtResource("1_bcv0i")
+item_data = ExtResource("2_frktu")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1397684165]
+texture = ExtResource("1_la7re")
+region_enabled = true
+region_rect = Rect2(19, 33, 12, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1450288364]
+shape = SubResource("CapsuleShape2D_dg806")

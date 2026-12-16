@@ -2,7 +2,7 @@ extends Node
 
 signal changed
 
-const MAX_SLOTS := 15
+const MAX_SLOTS := 30
 
 # id -> { "data": ItemData, "count": int }
 var items: Dictionary = {}

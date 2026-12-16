@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://b3s2y82mnnspk"]
+
+[ext_resource type="Script" uid="uid://m65rs61e5cpp" path="res://assets/Scripts/animal_pen.gd" id="1_c3804"]
+[ext_resource type="PackedScene" uid="uid://drq1jpsht6idq" path="res://assets/Scenes/piggy.tscn" id="2_yjw18"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pmfg4"]
+size = Vector2(125, 200)
+
+[node name="AnimalPen" type="Node2D" unique_id=1341074811]
+script = ExtResource("1_c3804")
+pig_item_id = &"Pig_escape"
+returned_pig_scene = ExtResource("2_yjw18")
+total_needed = 10
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1111867199]
+
+[node name="Drop Zone" type="Area2D" parent="." unique_id=2096794606]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Drop Zone" unique_id=238113843]
+position = Vector2(52.5, 90)
+shape = SubResource("RectangleShape2D_pmfg4")
+
+[node name="AnimalSpots" type="Node2D" parent="." unique_id=1790174603]
+
+[node name="Marker2D" type="Marker2D" parent="AnimalSpots" unique_id=244922915]
+position = Vector2(2, 157)
+
+[node name="Marker2D2" type="Marker2D" parent="AnimalSpots" unique_id=231352924]
+position = Vector2(53, 159)
+
+[node name="Marker2D3" type="Marker2D" parent="AnimalSpots" unique_id=1982140753]
+position = Vector2(64, 127)
+
+[node name="Marker2D4" type="Marker2D" parent="AnimalSpots" unique_id=404931671]
+position = Vector2(32, 81)
+
+[node name="Marker2D5" type="Marker2D" parent="AnimalSpots" unique_id=70385326]
+position = Vector2(97, 32)
+
+[node name="Marker2D6" type="Marker2D" parent="AnimalSpots" unique_id=554721891]
+position = Vector2(80, 47)
+
+[node name="Marker2D7" type="Marker2D" parent="AnimalSpots" unique_id=1320280591]
+position = Vector2(93, 96)
+
+[node name="Marker2D8" type="Marker2D" parent="AnimalSpots" unique_id=1239413644]
+position = Vector2(26, 110)
+
+[node name="Marker2D9" type="Marker2D" parent="AnimalSpots" unique_id=785735957]
+position = Vector2(26, 40)
+
+[node name="Marker2D10" type="Marker2D" parent="AnimalSpots" unique_id=1308494044]
+position = Vector2(99, 159)
+
+[node name="Label" type="Label" parent="." unique_id=1095304015]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "F :  return animal"

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dblh2r4aanyc"]
+
+[ext_resource type="Texture2D" uid="uid://dv4ctn2gffq6y" path="res://assets/2D_tilemap_assets/Cute_Fantasy_Free/Outdoor decoration/Outdoor_Decor_Free.png" id="1_henhl"]
+[ext_resource type="Script" uid="uid://cjdkpqs310ll" path="res://assets/Scripts/world_item.gd" id="1_r766k"]
+[ext_resource type="Resource" uid="uid://b0t84kla85k0j" path="res://assets/items/mulch_leaves.tres" id="2_r766k"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pmfg4"]
+radius = 9.0
+
+[node name="MulchLeaves" type="Area2D" unique_id=1254825793]
+collision_layer = 4
+script = ExtResource("1_r766k")
+item_data = ExtResource("2_r766k")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1970894607]
+texture = ExtResource("1_henhl")
+region_enabled = true
+region_rect = Rect2(96, 48, 16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1911786937]
+shape = SubResource("CircleShape2D_pmfg4")

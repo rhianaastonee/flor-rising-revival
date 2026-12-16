@@ -4,4 +4,6 @@
 
 [resource]
 script = ExtResource("1_dg806")
+id = &"Red Potion"
+slot_index = 1
 metadata/_custom_type_script = "uid://dfea4poh3fn7j"

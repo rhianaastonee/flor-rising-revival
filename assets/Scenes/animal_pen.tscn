@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://b3s2y82mnnspk"]
+
+[ext_resource type="Script" uid="uid://m65rs61e5cpp" path="res://assets/Scripts/animal_pen.gd" id="1_c3804"]
+[ext_resource type="PackedScene" uid="uid://drq1jpsht6idq" path="res://assets/Scenes/piggy.tscn" id="2_yjw18"]
+[ext_resource type="FontFile" uid="uid://bx47dxq5nqv2l" path="res://assets/fonts/PixelOperator8.ttf" id="3_yjw18"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pmfg4"]
+size = Vector2(125, 192)
+
+[sub_resource type="LabelSettings" id="LabelSettings_is3j1"]
+
+[node name="AnimalPen" type="Node2D" unique_id=1341074811]
+script = ExtResource("1_c3804")
+pig_item_id = &"pig_escape"
+returned_pig_scene = ExtResource("2_yjw18")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1111867199]
+
+[node name="DropZone" type="Area2D" parent="." unique_id=2096794606]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DropZone" unique_id=238113843]
+position = Vector2(52.5, 86)
+shape = SubResource("RectangleShape2D_pmfg4")
+
+[node name="AnimalSpots" type="Node2D" parent="." unique_id=1790174603]
+
+[node name="Marker2D" type="Marker2D" parent="AnimalSpots" unique_id=244922915]
+position = Vector2(2, 157)
+
+[node name="Marker2D2" type="Marker2D" parent="AnimalSpots" unique_id=231352924]
+position = Vector2(53, 159)
+
+[node name="Marker2D3" type="Marker2D" parent="AnimalSpots" unique_id=1982140753]
+position = Vector2(64, 127)
+
+[node name="Marker2D4" type="Marker2D" parent="AnimalSpots" unique_id=404931671]
+position = Vector2(32, 81)
+
+[node name="Marker2D5" type="Marker2D" parent="AnimalSpots" unique_id=70385326]
+position = Vector2(97, 32)
+
+[node name="Marker2D6" type="Marker2D" parent="AnimalSpots" unique_id=554721891]
+position = Vector2(80, 47)
+
+[node name="Marker2D7" type="Marker2D" parent="AnimalSpots" unique_id=1320280591]
+position = Vector2(93, 96)
+
+[node name="Marker2D8" type="Marker2D" parent="AnimalSpots" unique_id=1239413644]
+position = Vector2(26, 110)
+
+[node name="Marker2D9" type="Marker2D" parent="AnimalSpots" unique_id=785735957]
+position = Vector2(26, 40)
+
+[node name="Marker2D10" type="Marker2D" parent="AnimalSpots" unique_id=1308494044]
+position = Vector2(99, 159)
+
+[node name="Prompt" type="Label" parent="." unique_id=1095304015]
+z_index = 10
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 81.0
+offset_top = 180.0
+offset_right = 214.0
+offset_bottom = 215.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.22819878, 0.27745742)
+theme_override_fonts/font = ExtResource("3_yjw18")
+theme_override_font_sizes/font_size = 8
+text = "F :  return
+animals"
+label_settings = SubResource("LabelSettings_is3j1")

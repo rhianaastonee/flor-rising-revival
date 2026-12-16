@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://d23hgse0fot65"]
+
+[ext_resource type="Texture2D" uid="uid://b7tecaw0f0bov" path="res://assets/2D_tilemap_assets/Cute_Fantasy_Free/Animals/Pig/Pig.png" id="1_7onlf"]
+[ext_resource type="Script" uid="uid://cjdkpqs310ll" path="res://assets/Scripts/world_item.gd" id="1_2851j"]
+[ext_resource type="Resource" uid="uid://b3yxympwp54ep" path="res://assets/items/Pig_escape.tres" id="2_lkw6x"]
+[ext_resource type="Script" uid="uid://bvsl4au1s4m1k" path="res://assets/Scripts/wander.gd" id="4_6yd3g"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lkw6x"]
+atlas = ExtResource("1_7onlf")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6yd3g"]
+atlas = ExtResource("1_7onlf")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_erb8p"]
+atlas = ExtResource("1_7onlf")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mko0d"]
+atlas = ExtResource("1_7onlf")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x2ka0"]
+atlas = ExtResource("1_7onlf")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pmfg4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lkw6x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6yd3g")
+}],
+"loop": 2,
+"name": &"pig_idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_erb8p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mko0d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x2ka0")
+}],
+"loop": 1,
+"name": &"pig_walking",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_pmfg4"]
+radius = 7.9999957
+height = 24.002102
+
+[node name="Pig_escape" type="Area2D" unique_id=8790447]
+collision_layer = 4
+script = ExtResource("1_2851j")
+item_data = ExtResource("2_lkw6x")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=207107287]
+sprite_frames = SubResource("SpriteFrames_pmfg4")
+animation = &"pig_walking"
+autoplay = "pig_walking"
+frame_progress = 0.96824706
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=572035613]
+position = Vector2(-1, 0)
+rotation = 1.5718541
+shape = SubResource("CapsuleShape2D_pmfg4")
+
+[node name="wander" type="Node2D" parent="." unique_id=675261265 node_paths=PackedStringArray("sprite")]
+script = ExtResource("4_6yd3g")
+sprite = NodePath("../AnimatedSprite2D")
+walk_animation = &"pig_walking"
+faces_right_by_default = false

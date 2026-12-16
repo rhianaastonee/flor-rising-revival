@@ -13,7 +13,7 @@ modulate_color = Color(1, 1, 1, 0.50980395)
 [sub_resource type="LabelSettings" id="LabelSettings_qq6xu"]
 font = ExtResource("1_x3et2")
 font_color = Color(0.28235295, 0.53333336, 0, 1)
-outline_size = 4
+outline_size = 3
 outline_color = Color(0.010090301, 0.010090301, 0.010090301, 1)
 
 [sub_resource type="AudioStream" id="AudioStream_j3pel"]
@@ -73,14 +73,6 @@ theme_override_fonts/font = ExtResource("2_n8jif")
 theme_override_font_sizes/font_size = 14
 toggle_mode = true
 text = "Start Game"
-
-[node name="key binding" type="Button" parent="PanelContainer/VBoxContainer" unique_id=1379986260]
-layout_mode = 2
-size_flags_horizontal = 4
-theme_override_colors/font_color = Color(0.39526632, 0.19856897, 0.03597307, 1)
-theme_override_fonts/font = ExtResource("2_n8jif")
-theme_override_font_sizes/font_size = 8
-text = "Key Binding"
 
 [node name="exit" type="Button" parent="PanelContainer/VBoxContainer" unique_id=1092566243]
 layout_mode = 2

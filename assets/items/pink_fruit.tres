@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bd1v2gbp8sj05"]
+
+[ext_resource type="Script" uid="uid://dfea4poh3fn7j" path="res://assets/Scripts/item_data.gd" id="1_6mh6f"]
+[ext_resource type="Texture2D" uid="uid://bnjhjppcakt2a" path="res://assets/Screenshot 2026-12-07 015520.png" id="1_wvooi"]
+
+[resource]
+script = ExtResource("1_6mh6f")
+id = &"Pinki Fruit"
+icon = ExtResource("1_wvooi")
+slot_index = 2
+metadata/_custom_type_script = "uid://dfea4poh3fn7j"

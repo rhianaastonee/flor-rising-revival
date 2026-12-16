@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://c6vd2k2gly00w"]
+
+[ext_resource type="Texture2D" uid="uid://c4nbm26yngcau" path="res://assets/2D_tilemap_assets/Cute_Fantasy_Free/Tiles/fruit.png" id="1_h8tss"]
+[ext_resource type="Script" uid="uid://cjdkpqs310ll" path="res://assets/Scripts/world_item.gd" id="1_s28s8"]
+[ext_resource type="Resource" uid="uid://b1e7lo67crvj4" path="res://assets/items/RedFruit_ID.tres" id="2_ni2g3"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pmfg4"]
+radius = 7.0
+
+[node name="Red Fruit" type="Area2D" unique_id=1038882409]
+collision_layer = 4
+script = ExtResource("1_s28s8")
+item_data = ExtResource("2_ni2g3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=988986610]
+texture = ExtResource("1_h8tss")
+region_enabled = true
+region_rect = Rect2(2, 50, 11, 13)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=34278033]
+shape = SubResource("CircleShape2D_pmfg4")

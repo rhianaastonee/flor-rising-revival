@@ -14,13 +14,20 @@ func _unhandled_input(event: InputEvent) -> void:
 		visible = not visible
 		
 func refresh() -> void:
-	var i := 0
+	for slot in slots:
+		slot.clear()
 	for id in Inventory.items:
-		if i >= slots.size():
-			break
-		var slot_data = Inventory.items[id]
-		slots[i].set_item(slot_data.data, slot_data.count)
-		i += 1
-	while i < slots.size():
-		slots[i].clear()
-		i += 1
+		var entry = Inventory.items[id]
+		var idx: int = entry.data.slot_index
+		if idx >= 0 and idx < slots.size():
+			slots[idx].set_item(entry.data, entry.count)
+
+func toggle() -> void:
+	visible = not visible
+
+
+
+
+
+func _on_bag_button_pressed() -> void:
+	pass # Replace with function body.

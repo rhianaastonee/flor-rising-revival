@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://caxn20ki1xp3f"]
+
+[ext_resource type="Texture2D" uid="uid://qmeepqib4g2d" path="res://assets/2D_tilemap_assets/Cute_Fantasy_Free/Animals/Sheep/Sheep.png" id="1_4oi3v"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_147vd"]
+atlas = ExtResource("1_4oi3v")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_elm66"]
+atlas = ExtResource("1_4oi3v")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7iw08"]
+atlas = ExtResource("1_4oi3v")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t8s5v"]
+atlas = ExtResource("1_4oi3v")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ybvgc"]
+atlas = ExtResource("1_4oi3v")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pmfg4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_147vd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_elm66")
+}],
+"loop": 1,
+"name": &"sheep_idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7iw08")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t8s5v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ybvgc")
+}],
+"loop": 1,
+"name": &"sheep_walk",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_j1ehq"]
+radius = 9.999925
+height = 29.999775
+
+[node name="sheep_escaped" type="Area2D" unique_id=2018530633]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1626107044]
+sprite_frames = SubResource("SpriteFrames_pmfg4")
+animation = &"sheep_idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1047665511]
+rotation = -1.5669228
+shape = SubResource("CapsuleShape2D_j1ehq")

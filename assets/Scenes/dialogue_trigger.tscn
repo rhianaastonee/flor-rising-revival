@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://3h7yxh8tooth"]
+
+[ext_resource type="Script" uid="uid://d1cehtwka6ej3" path="res://assets/Scripts/dialogue_trigger.gd" id="1_ftnbm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pmfg4"]
+
+[node name="DialogueTrigger" type="Area2D" unique_id=2091838053]
+collision_layer = 0
+script = ExtResource("1_ftnbm")
+lines = Array[String]([""])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1980965471]
+shape = SubResource("RectangleShape2D_pmfg4")

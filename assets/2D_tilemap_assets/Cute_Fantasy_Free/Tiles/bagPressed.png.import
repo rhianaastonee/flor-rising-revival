@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cdohjg4cer551"
-path="res://.godot/imported/coin.png-8bbcb72414c4c7281612cecc548f7ec3.ctex"
+uid="uid://bjioawbs5cw41"
+path="res://.godot/imported/bagPressed.png-aeb36fa8047d5a2d7ebb4c0ec0e79265.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/items/coin.png"
-dest_files=["res://.godot/imported/coin.png-8bbcb72414c4c7281612cecc548f7ec3.ctex"]
+source_file="res://assets/2D_tilemap_assets/Cute_Fantasy_Free/Tiles/bagPressed.png"
+dest_files=["res://.godot/imported/bagPressed.png-aeb36fa8047d5a2d7ebb4c0ec0e79265.ctex"]
 
 [params]
 
